@@ -1,3 +1,3 @@
-# Guild-glory-2
+# Obito
 
 Initial repository setup for Zip2Git.
